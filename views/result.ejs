@@ -1,0 +1,14 @@
+<%- include('./base/header.ejs') %>
+
+<h1>Results for "<%= searchQuery %>"</h1>
+    <% if (student.length > 0) { %>
+        <ul>
+            <% students.forEach(student => { %>
+            <li> <%= student.name %> - <%= student.email %></li>
+            <% }) %>
+        </ul>
+    <%} else { %>
+        <p> No matching student found.</p>
+    <% } %>
+    <a href="/">Back to Search</a>
+<%- include('./base/footer.ejs') %>
